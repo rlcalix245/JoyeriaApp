@@ -1,0 +1,26 @@
+JoyeriaApp - Sistema de Joyería y Bisutería (Java Swing + SQL Server)
+
+PASO 1 - Base de datos
+  Abra joyeria_bd.sql en SQL Server Management Studio y ejecútelo completo (F5).
+  Crea la base JoyeriaDB con tablas, triggers, vistas y datos de prueba.
+  (Si lo ejecuta otra vez, borra y vuelve a crear todo.)
+
+PASO 2 - Que Java pueda conectarse
+  - SQL Server Configuration Manager > Protocolos de SQL Server > TCP/IP = Habilitado. Reinicie el servicio.
+  - SSMS > clic derecho en el servidor > Propiedades > Seguridad > "Modo SQL Server y Windows".
+  - Que el usuario "sa" (u otro) esté habilitado y tenga contraseña.
+  - Abra la clase Conexion.java y escriba USUARIO y CLAVE (y INSTANCIA si usa SQLEXPRESS).
+
+PASO 3 - Abrir en NetBeans
+  File > Open Project > carpeta JoyeriaApp (proyecto Maven; necesita internet la primera vez
+  para descargar el driver mssql-jdbc). Ejecutar con F6.
+
+Usuarios de prueba:
+  ana.reyes / admin123     (Administrador)
+  sofia.c   / trabajo123   (Trabajador)
+  luis.p    / venta123     (Vendedor)
+
+Permisos:
+  Vendedor      -> solo Ventas > Nueva venta (productos y clientes ya existentes).
+  Trabajador    -> lo anterior + ingresar productos nuevos y clientes nuevos. No modifica ni elimina.
+  Administrador -> todo (modificar, eliminar, desactivar, anular, empleados, consultas).
