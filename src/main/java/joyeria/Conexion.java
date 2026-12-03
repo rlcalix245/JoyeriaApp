@@ -22,6 +22,6 @@ private static final String CLAVE = "Joyeria123!";
                 + (INSTANCIA.isEmpty() ? "" : ";instanceName=" + INSTANCIA)
                 + ";databaseName=" + BASE_DE_DATOS
                 + ";encrypt=true;trustServerCertificate=true;loginTimeout=8";
-        return DriverManager.getConnection(url, USUARIO, CLAVE);
+        return DriverManager.getConnection(url, USUARIO, CLAVE); //Prueba
     }
 }
